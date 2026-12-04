@@ -4,7 +4,7 @@ _Nota: variante della classica cotoletta alla milanese preparata con il pollo al
 
 **Tipologia:** carne bianca
 
-**Tempo di preparazione:** 25 minuti
+**Ultima volta mangiato:** 03-12-2026
 
 **Ultima volta mangiato:** 24-09-2026
 
