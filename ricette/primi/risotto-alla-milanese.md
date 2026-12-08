@@ -4,7 +4,7 @@
 
 **Tempo di preparazione:** 30 minuti
 
-**Ultima volta mangiato:** 05-09-2026
+**Ultima volta mangiato:** 08-12-2026
 
 ## Ingredienti (per 4 persone)
 
